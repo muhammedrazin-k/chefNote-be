@@ -1,0 +1,103 @@
+{
+  "allvideos": [
+    {
+      "id": "cb1a",
+      "caption": "chocolate cake",
+      "imageUrl": "https://i.pinimg.com/736x/bc/13/e8/bc13e872dd755c6f4517cc73d6e27474.jpg",
+      "youtubeUrl": "https://www.youtube.com/embed/TbpJivknCzs?autoplay=1"
+    },
+    {
+      "id": "0008",
+      "caption": "veg kuruma ",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_mzDP62YeKyaNXdOjQNJyK6FSzxbGZ6kWcg&s",
+      "youtubeUrl": "https://www.youtube.com/embed/oxbDAo09rmE?autoplay=1"
+    },
+    {
+      "id": "8f81",
+      "caption": "oreo milk shake",
+      "imageUrl": "https://i.pinimg.com/736x/94/4f/89/944f89ee6d3c032797dc52a0eb986e76.jpg",
+      "youtubeUrl": "https://www.youtube.com/embed/2rbSamGGwxU?autoplay=1"
+    },
+    {
+      "id": "5e6a",
+      "caption": "falooda",
+      "imageUrl": "https://i.pinimg.com/736x/0e/7a/da/0e7ada8732136c5cff77dac44611a290.jpg",
+      "youtubeUrl": "https://www.youtube.com/embed/cDpAnjkaEIQ?autoplay=1"
+    }
+  ],
+  "category": [
+    {
+      "id": "6c88",
+      "name": "bakery items",
+      "videos": [
+        {
+          "id": "dfe4",
+          "caption": "chicken cutlet",
+          "imageUrl": "https://i.pinimg.com/736x/da/d1/b9/dad1b92bf84f83b802b4f089857e792e.jpg",
+          "youtubeUrl": "https://www.youtube.com/embed/7ZiQWfkI5Eg?autoplay=1"
+        }
+      ]
+    },
+    {
+      "id": "9d0e",
+      "name": "ice creams",
+      "videos": []
+    },
+    {
+      "id": "f00f",
+      "name": "NON-Veg",
+      "videos": [
+        {
+          "id": "ace9",
+          "caption": "chicken mandhi",
+          "imageUrl": "https://i.pinimg.com/736x/7f/24/d3/7f24d3138d0f2aa9ba36d1f775063798.jpg",
+          "youtubeUrl": "https://www.youtube.com/embed/-nEu2im6chs?autoplay=1"
+        },
+        {
+          "id": "bab7",
+          "caption": "egg puffs",
+          "imageUrl": "https://i.pinimg.com/736x/86/0c/45/860c459baadfc7e9e22f6ab9af83e0aa.jpg",
+          "youtubeUrl": "https://www.youtube.com/embed/INLdWmigTPM?autoplay=1"
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "0008",
+      "caption": "veg kuruma ",
+      "youtubeUrl": "https://www.youtube.com/embed/oxbDAo09rmE?autoplay=1",
+      "localDate": "26/7/2025, 7:39:46 am"
+    },
+    {
+      "id": "cb1a",
+      "caption": "chocolate cake",
+      "youtubeUrl": "https://www.youtube.com/embed/TbpJivknCzs?autoplay=1",
+      "localDate": "26/7/2025, 12:14:10 pm"
+    },
+    {
+      "id": "f872",
+      "caption": "chilly chicken",
+      "youtubeUrl": "https://www.youtube.com/embed/Unv97OfCv4k?autoplay=1",
+      "localDate": "26/7/2025, 4:15:52 pm"
+    },
+    {
+      "id": "dfe4",
+      "caption": "chicken cutlet",
+      "youtubeUrl": "https://www.youtube.com/embed/7ZiQWfkI5Eg?autoplay=1",
+      "localDate": "26/7/2025, 6:57:51 pm"
+    },
+    {
+      "id": "ace9",
+      "caption": "chicken mandhi",
+      "youtubeUrl": "https://www.youtube.com/embed/-nEu2im6chs?autoplay=1",
+      "localDate": "11/11/2025, 3:42:32 PM"
+    },
+    {
+      "id": "5e6a",
+      "caption": "falooda",
+      "youtubeUrl": "https://www.youtube.com/embed/cDpAnjkaEIQ?autoplay=1",
+      "localDate": "11/11/2025, 3:42:55 PM"
+    }
+  ]
+}
